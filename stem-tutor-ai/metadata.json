@@ -1,0 +1,6 @@
+{
+  "name": "STEM Tutor AI",
+  "description": "AI-powered STEM tutor and educational competency-based diagnostician for handwritten math, physics, and chemistry solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

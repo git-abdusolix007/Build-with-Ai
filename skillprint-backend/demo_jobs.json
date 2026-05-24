@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Backend Python Engineer",
+    "description": "We are hiring a Backend Python Engineer to build scalable APIs for an academic analytics platform.",
+    "responsibilities": [
+      "Design and maintain FastAPI services and REST endpoints.",
+      "Implement database models, migrations, and query optimization strategies.",
+      "Collaborate with frontend engineers on API contracts and performance."
+    ],
+    "requirements": [
+      "Strong Python backend development experience.",
+      "Hands-on API Design and System Architecture exposure.",
+      "Practical understanding of Database Modeling and performance tuning."
+    ],
+    "desired_competencies": [
+      "API Design",
+      "Database Modeling",
+      "System Architecture",
+      "Performance Engineering"
+    ]
+  },
+  {
+    "title": "ML Engineering Intern",
+    "description": "Join our ML team to prototype learning analytics models and deploy experimentation pipelines.",
+    "responsibilities": [
+      "Build baseline models for student outcome prediction.",
+      "Implement feature pipelines and evaluate model performance.",
+      "Document experimental findings for technical and non-technical teams."
+    ],
+    "requirements": [
+      "Foundation in Machine Learning and Optimization.",
+      "Understanding of Linear Regression, Classification, and validation metrics.",
+      "Ability to reason about Gradient Descent and regularization."
+    ],
+    "desired_competencies": [
+      "Machine Learning",
+      "Linear Regression",
+      "Classification",
+      "Gradient Descent"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "description": "Seeking a Data Analyst to transform educational assessment data into actionable insights.",
+    "responsibilities": [
+      "Analyze score trends and student performance distributions.",
+      "Build dashboards and recurring data reports for faculty.",
+      "Work with stakeholders to define decision-driving metrics."
+    ],
+    "requirements": [
+      "Strong data interpretation and statistics foundations.",
+      "Ability to design metric frameworks and explain results clearly.",
+      "Familiarity with SQL-style thinking and data quality controls."
+    ],
+    "desired_competencies": [
+      "Data Analysis",
+      "Model Evaluation",
+      "Statistics",
+      "Reporting"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "description": "Build end-to-end features across analytics dashboards, APIs, and data ingestion workflows.",
+    "responsibilities": [
+      "Develop frontend features and backend APIs collaboratively.",
+      "Own feature delivery from database design to UI integration.",
+      "Improve reliability, testing, and deployment quality."
+    ],
+    "requirements": [
+      "Balanced engineering profile across algorithms and systems.",
+      "Comfort with API Design, Data Structures, and DevOps fundamentals.",
+      "Strong debugging and cross-functional communication skills."
+    ],
+    "desired_competencies": [
+      "API Design",
+      "Data Structures",
+      "System Architecture",
+      "DevOps"
+    ]
+  },
+  {
+    "title": "Algorithmic Problem Solving Tutor",
+    "description": "Teach advanced algorithmic thinking to university students preparing for contests and interviews.",
+    "responsibilities": [
+      "Mentor students on Dynamic Programming and Graph Algorithms.",
+      "Create structured practice plans around Complexity Analysis.",
+      "Review student solutions and provide rigorous feedback."
+    ],
+    "requirements": [
+      "Exceptional Algorithms and Theory performance.",
+      "Ability to explain proofs and optimization strategies clearly.",
+      "Experience with competitive programming style problem solving."
+    ],
+    "desired_competencies": [
+      "Dynamic Programming",
+      "Graph Algorithms",
+      "Complexity Analysis",
+      "Proof Techniques"
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-background text-on-background min-h-screen;
+  font-family: 'Inter', sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.shadow-level-1 {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.shadow-level-2 {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.07);
+}
+
+.card-border {
+  border: 1px solid #F1F5F9;
+}
+
+.print-document {
+  background-color: white;
+  margin: 40px auto;
+  min-height: 1056px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media print {
+  body {
+    background-color: white;
+  }
+
+  .print-document {
+    margin: 0;
+    box-shadow: none;
+    min-height: auto;
+  }
+
+  .hide-on-print {
+    display: none !important;
+  }
+}
